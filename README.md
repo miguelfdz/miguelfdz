@@ -1,6 +1,6 @@
 <h1 align="center">Miguel Fernández</h1>
 
-<p align="center"><strong>Ingeniero de software · Fencode</strong></p>
+<p align="center"><strong>CEO de · Fencode</strong></p>
 
 <p align="center">
   <a href="https://miguelfdz.dev/"><strong>Explora mi portafolio en miguelfdz.dev ↗</strong></a>
