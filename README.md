@@ -30,8 +30,7 @@
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <a href="https://github.com/miguelfdz/PC-BuildAR"><img src="https://raw.githubusercontent.com/miguelfdz/PC-BuildAR/master/Utilities/cpu_button.png" alt="Gráfico del procesador de PC-BuildAR" width="112"></a>
-      <h3><a href="https://github.com/miguelfdz/PC-BuildAR">PC-BuildAR</a></h3>
+      <h3><a href="https://github.com/miguelfdz/PC-BuildAR">🖥️ PC-BuildAR</a></h3>
       <p>Explora cómo se montan el procesador, la memoria RAM y la tarjeta gráfica en una placa base con realidad aumentada.</p>
       <p><img alt="Realidad aumentada" src="https://img.shields.io/badge/Realidad_aumentada-0F766E?style=flat-square"></p>
       <a href="https://github.com/miguelfdz/PC-BuildAR">Ver repositorio ↗</a>
